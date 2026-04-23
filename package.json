@@ -1,0 +1,13 @@
+{
+  "name": "suistody-skill",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Suistody skill for Pieverse / Purr-Fect Claw. Query vaults and operate via Privy TEE agent on Sui.",
+  "private": true,
+  "dependencies": {
+    "@suistody/core": "^0.4.0",
+    "@privy-io/node": "^0.16.0",
+    "@mysten/sui": "^2.5.0",
+    "@noble/hashes": "^2.0.0"
+  }
+}
